@@ -1,0 +1,56 @@
+"Chave da item","Resumo","Tipo de item","Status","Prioridade","Descrição","Chave pai"
+"SCRUM-34","US09/ST2 – Garantir que a remoção do histórico não afete o catálogo","Subtarefa","Em andamento","Medium","Responsável: Bianca França
+Estimativa: 3h","SCRUM-13"
+"SCRUM-33","US09/ST1 – Implementar a remoção de registros do histórico","Subtarefa","Em andamento","Medium","Responsável: Bianca França
+Estimativa: 2h","SCRUM-13"
+"SCRUM-32","US08/ST2 – Calcular quantidade de filmes, séries e tempo total de reprodução","Subtarefa","Em andamento","Medium","Responsável: Davi Antunes
+Estimativa: 3h","SCRUM-12"
+"SCRUM-31","US08/ST1 – Identificar os gêneros mais assistidos","Subtarefa","Em andamento","Medium","Responsável: Davi Antunes
+Estimativa: 3h","SCRUM-12"
+"SCRUM-30","US07/ST2 – Permitir ordenação por data, conteúdo ou gênero","Subtarefa","Em andamento","Medium","Responsável: Isabella Argolo
+Estimativa: 3h","SCRUM-11"
+"SCRUM-29","US07/ST1 – Implementar consulta dos registros do histórico","Subtarefa","Em andamento","Medium","Responsável: Isabella Argolo
+Estimativa: 2h","SCRUM-11"
+"SCRUM-28","US06/ST3 – Marcar automaticamente um filme ou episódio como concluído ao finalizar sua reprodução","Subtarefa","Em andamento","Medium","Responsável: Bianca França
+Estimativa: 2h","SCRUM-10"
+"SCRUM-27","US06/ST2 – Identificar o primeiro episódio ainda não assistido","Subtarefa","Em andamento","Medium","Responsável: Bianca França
+Estimativa: 3h","SCRUM-10"
+"SCRUM-26","US06/ST1 – Associar episódios assistidos ao usuário","Subtarefa","Em andamento","Medium","Responsável: Bianca França
+Estimativa: 3h","SCRUM-10"
+"SCRUM-25","US05/ST3 – Retomar a reprodução utilizando o último ponto registrado","Subtarefa","Em andamento","Medium","Responsável: Davi Antunes
+Estimativa: 3h","SCRUM-9"
+"SCRUM-24","US05/ST2 – Atualizar o progresso durante a reprodução","Subtarefa","Em andamento","Medium","Responsável: Davi Antunes
+Estimativa: 3h","SCRUM-9"
+"SCRUM-23","US05/ST1 – Definir a informação de tempo assistido","Subtarefa","Em andamento","Medium","Responsável: Davi Antunes
+Estimativa: 2h","SCRUM-9"
+"SCRUM-22","US04/ST2 – Registrar automaticamente o histórico ao iniciar ou atualizar uma reprodução","Subtarefa","Em andamento","Medium","Responsável: Isabella Argolo
+Estimativa: 3h","SCRUM-8"
+"SCRUM-21","US04/ST1 – Criar o registro de histórico com conteúdo, data e horário","Subtarefa","Em andamento","Medium","Responsável: Isabella Argolo
+Estimativa: 3h","SCRUM-8"
+"SCRUM-20","US03/ST2 – Associar a reprodução ao usuário e ao conteúdo selecionado","Subtarefa","Em andamento","Medium","Responsável: Bianca França
+Estimativa: 2h","SCRUM-7"
+"SCRUM-19","US03/ST1 – Implementar a seleção de um item da lista para iniciar a reprodução","Subtarefa","Em andamento","Medium","Responsável: Bianca França
+Estimativa: 2h","SCRUM-7"
+"SCRUM-18","US02/ST2 – Implementar a alteração de posição sem perder os demais elementos","Subtarefa","Em andamento","Medium","Responsável: Davi Antunes
+Estimativa: 3h","SCRUM-6"
+"SCRUM-17","US02/ST1 – Definir a operação de movimentação de um item dentro da lista","Subtarefa","Em andamento","Medium","Responsável: Davi Antunes
+Estimativa: 2h","SCRUM-6"
+"SCRUM-16","US01/ST3 – Permitir a remoção de um conteúdo da lista","Subtarefa","Em andamento","Medium","Responsável: Isabella Argolo
+Estimativa: 2h","SCRUM-5"
+"SCRUM-15","US01/ST2 – Implementar a inserção de conteúdos na lista preservando a ordem de inserção","Subtarefa","Em andamento","Medium","Responsável: Isabella Argolo
+Estimativa: 3h","SCRUM-5"
+"SCRUM-14","US01/ST1 – Identificar os dados necessários para representar um item da lista","Subtarefa","Em andamento","Medium","Responsável: Isabella Argolo
+Estimativa: 2h","SCRUM-5"
+"SCRUM-13","US09 – Remover itens do histórico sem afetar o catálogo","História","Em andamento","Medium","COMO Usuário, QUERO remover itens do meu histórico sem remover o conteúdo do catálogo, PARA controlar meus registros pessoais.",""
+"SCRUM-12","US08 – Visualizar gêneros e estatísticas de reprodução","História","Em andamento","Medium","COMO Usuário, QUERO visualizar meus gêneros e estatísticas de reprodução, PARA conhecer meus hábitos de consumo.",""
+"SCRUM-11","US07 – Consultar e ordenar o histórico","História","Em andamento","Medium","COMO Usuário, QUERO consultar e ordenar meu histórico, PARA localizar e analisar os conteúdos que já assisti.",""
+"SCRUM-10","US06 – Controlar episódios assistidos de uma série","História","Em andamento","Medium","COMO Usuário, QUERO controlar os episódios assistidos de uma série, PARA saber qual episódio devo assistir em seguida.",""
+"SCRUM-9","US05 – Salvar progresso de reprodução","História","Em andamento","Medium","COMO Usuário, QUERO salvar meu progresso de reprodução, PARA continuar o conteúdo exatamente de onde parei.",""
+"SCRUM-8","US04 – Registrar automaticamente a reprodução no histórico","História","Em andamento","Medium","COMO Usuário, QUERO registrar automaticamente minha reprodução no histórico, PARA acompanhar os conteúdos que já assisti.",""
+"SCRUM-7","US03 – Iniciar reprodução a partir da lista","História","Em andamento","Medium","COMO Usuário, QUERO iniciar a reprodução a partir da lista, PARA assistir ao conteúdo escolhido.",""
+"SCRUM-6","US02 – Reorganizar a lista ""Assistir depois""","História","Em andamento","Medium","COMO Usuário, QUERO reorganizar minha lista ""Assistir depois"", PARA definir a ordem de prioridade dos conteúdos.",""
+"SCRUM-5","US01 – Adicionar filmes ou séries à lista ""Assistir depois""","História","Em andamento","Medium","COMO Usuário, QUERO adicionar filmes ou séries à lista ""Assistir depois"", PARA organizar os conteúdos que desejo assistir.",""
+"SCRUM-4","Subtarefa 2.1","Subtarefa","Em andamento","","",""
+"SCRUM-3","Tarefa 3","Tarefa","Em análise","","",""
+"SCRUM-2","Tarefa 2","História","Em análise","","",""
+"SCRUM-1","Tarefa 1","Tarefa","Em andamento","","",""
